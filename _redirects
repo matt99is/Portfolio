@@ -1,2 +1,5 @@
+/foundry  /foundry/index.html  200
+/foundry/  /foundry/index.html  200
+/foundry/*  /foundry/:splat  200
 /images/*  /images/:splat  200
 /*  https://lelonek.webflow.io/:splat  301!
